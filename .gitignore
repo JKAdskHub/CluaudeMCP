@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+dist/
+*.egg-info/
+uv.lock
+
+# Secrets and local config (never commit)
+claude_desktop_config.json
+**/gmail_credentials.json
+**/gmail_token.json
+**/client_secret*.json
+credentials.json
+token.json
+
+# User statements and generated reports
+*.pdf
+cc-statement-reports/
+combined-charts/
+ingest-cache/

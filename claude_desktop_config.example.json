@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cc-statements": {
+      "command": "/Users/j523/source/CluaudeMCP/.venv/bin/python",
+      "args": ["-m", "cc_statement_mcp.server"],
+      "env": {
+        "ANTHROPIC_API_KEY": "your-key-here",
+        "ANTHROPIC_MODEL": "claude-sonnet-5-5"
+      }
+    }
+  }
+}

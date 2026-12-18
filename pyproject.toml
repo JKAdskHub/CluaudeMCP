@@ -1,0 +1,34 @@
+[project]
+name = "cc-statement-mcp"
+version = "0.1.0"
+description = "MCP server: analyze credit card statement PDFs, spending reports, and Q&A via Claude"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=2.0.0",
+    "anthropic>=0.40.0",
+    "pdfplumber>=0.11.0",
+    "pydantic>=2.0.0",
+    "pillow>=10.0.0",
+    "pypdf>=4.0.0",
+]
+
+[project.optional-dependencies]
+gmail = [
+    "google-api-python-client>=2.100.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.0",
+]
+
+[project.scripts]
+cc-statement-mcp = "cc_statement_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cc_statement_mcp"]
+
+[tool.hatch.build]
+sources = ["src"]
