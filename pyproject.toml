@@ -3,6 +3,7 @@ name = "cc-statement-mcp"
 version = "0.1.0"
 description = "MCP server: analyze credit card statement PDFs, spending reports, and Q&A via Claude"
 readme = "README.md"
+license = { text = "BDL-1.0" }
 requires-python = ">=3.11"
 dependencies = [
     "mcp[cli]>=2.0.0",

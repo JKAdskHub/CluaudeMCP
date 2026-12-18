@@ -159,4 +159,7 @@ uv run mcp dev src/cc_statement_mcp/server.py
 
 ## License
 
-MIT (add a LICENSE file if you publish this repository).
+**BDL (Personal Learning Use Only)** — see [LICENSE](LICENSE).
+
+- **Allowed:** individual, personal, non-commercial use for learning and experimentation.
+- **Not allowed:** business, commercial, or organizational use without separate written permission from the copyright holder.
